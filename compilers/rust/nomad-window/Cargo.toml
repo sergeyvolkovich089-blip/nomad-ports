@@ -7,4 +7,4 @@ description = "What a Rust program prints goes into the shell's window"
 [workspace]
 
 [dependencies]
-nomad-pad = { path = "../../../../user-servers/native/libpad/rust" }
+nomad-pad = { path = "../../../../lib/libpad/rust" }

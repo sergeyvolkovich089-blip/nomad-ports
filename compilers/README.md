@@ -77,7 +77,7 @@ compiled std in `lib/rustlib`:
   the system's own programs.
 * `cargo` has no git and no network: path dependencies and crates in a folder made
   by `cargo vendor` on another machine. `nsh` has no current folder to look for
-  `.cargo/config.toml` in: `cargo build --offline --config ~/x/.cargo/config.toml`.
+  `build/cargo-user.toml` in: `cargo build --offline --config ~/x/.cargo/config.toml`.
 * rustc writes the manifest of a program it links, cargo that of the copy in
   `target/debug`. A child gets no more than its parent has, and cargo has files
   alone, as `sh` and `make`: a program whose manifest lists more (`net`) is

@@ -11,7 +11,7 @@
 // `c.rs` speaks of the runtime as `crate`.
 use std::os::nomad::rt::*;
 
-#[path = "../../../../../user-servers/nomad-rt/src/c.rs"]
+#[path = "../../../../../lib/nomad-rt/src/c.rs"]
 mod c;
 
 mod heap {
